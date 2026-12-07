@@ -1,3 +1,5 @@
+Grupo: Jayme Paiva, Arthur Hammond, Rafael Gama
+
 ## Estratégia
 
 ### 1. Mapa na memória

@@ -1,5 +1,7 @@
 Grupo: Jayme Paiva, Arthur Hammond, Rafael Gama
 
+Nome do bot: Adam Jensen
+
 ## Estratégia
 
 ### 1. Mapa na memória
